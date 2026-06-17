@@ -1,0 +1,9 @@
+# NOTE: install torch SEPARATELY with the CUDA wheel first (see README.md).
+# These are the rest of the deps.
+diffusers>=0.31.0
+transformers>=4.44.0
+accelerate>=0.33.0
+peft>=0.12.0          # required to load the LCM LoRA
+safetensors>=0.4.0
+pillow>=10.0.0
+numpy>=1.26.0

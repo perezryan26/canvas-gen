@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Phase 0 artifacts
+phase0/sketch.png
+phase0/out.png
+
+# Models / caches (never commit weights)
+*.safetensors
+*.ckpt
+*.bin
+hf_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
